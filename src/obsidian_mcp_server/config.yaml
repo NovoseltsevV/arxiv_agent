@@ -1,0 +1,7 @@
+resources:
+  base_dir: "/Users/viktornovoselcev/Documents/ObsidianVaults/arXiv_agent/reports"
+  base_template_dir: "/Users/viktornovoselcev/Documents/ObsidianVaults/arXiv_agent/templates"
+
+tools:
+  base_dir: "/Users/viktornovoselcev/Documents/ObsidianVaults/arXiv_agent/reports"
+  max_items: 50

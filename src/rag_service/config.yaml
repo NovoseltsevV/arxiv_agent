@@ -1,0 +1,19 @@
+default:
+  app:
+    chroma_config:
+      base_dir: "/Users/viktornovoselcev/arXiv_agent/src/rag_service/db_and_weigths"
+      child_store_name: "arxiv_child_db"
+      parent_store_name: "arxiv_parent_db"
+      embedding_model_path: "/Users/viktornovoselcev/arXiv_agent/src/rag_service/db_and_weigths/multilingual-e5-large"
+      embedding_model_kwargs:
+        normalize_embeddings: true
+        batch_size: 32
+    
+    chunking_config:
+      parent_max_symbols: 10000
+      child_max_symbols: 2000
+      child_overlap: 200
+
+    service_config:
+      port: 8080
+      host: "0.0.0.0"

@@ -1,0 +1,5 @@
+search_tool:
+  max_results_per_query: 10
+
+load_tool:
+  base_dir: "/Users/viktornovoselcev/arXiv_agent/test_loads/archive_load"
